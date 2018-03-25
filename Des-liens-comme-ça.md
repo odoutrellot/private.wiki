@@ -6,5 +6,7 @@
 * [Solicycle](http://solicycle.org/)
 ## Montreuil
 * [HOCYCLO](http://www.ohcyclo.org/)
+## Autres 
+* [Stickers garé comme une merde](http://www.garecommeunemerde.fr/gcum/boutique/gcum-2/)
 
 * [Abe books](https://www.abebooks.fr/) : Site de récupération de livres rares ou plus édités 
