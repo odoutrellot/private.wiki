@@ -14,3 +14,4 @@
 * [La boutique du bois](https://www.laboutiquedubois.com/)
 * [Jardin des bordes](http://jardins-des-bordes.org/)
 * [Eco Design Fablab](http://ecodesignfablab.org/)
+* [Ifixit](https://fr.ifixit.com/)
