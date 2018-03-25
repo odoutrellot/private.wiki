@@ -9,9 +9,15 @@
 ## Autres 
 * [Stickers garé comme une merde](http://www.garecommeunemerde.fr/gcum/boutique/gcum-2/)
 
+# Rien de neuf
+## Informatique 
+* [Back market](https://www.backmarket.fr)
+## Réparer 
+* [Ifixit](https://fr.ifixit.com/)
+
 # Divers
 * [Abe books](https://www.abebooks.fr/) : Site de récupération de livres rares ou plus édités 
 * [La boutique du bois](https://www.laboutiquedubois.com/)
 * [Jardin des bordes](http://jardins-des-bordes.org/)
 * [Eco Design Fablab](http://ecodesignfablab.org/)
-* [Ifixit](https://fr.ifixit.com/)
+
