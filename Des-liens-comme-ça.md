@@ -13,3 +13,4 @@
 * [Abe books](https://www.abebooks.fr/) : Site de récupération de livres rares ou plus édités 
 * [La boutique du bois](https://www.laboutiquedubois.com/)
 * [Jardin des bordes](http://jardins-des-bordes.org/)
+* [Eco Design Fablab](http://ecodesignfablab.org/)
