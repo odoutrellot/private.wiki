@@ -5,4 +5,5 @@
 
 # Rien à voir 
 
-* [Des liens comme ça]
+* [Des liens comme ça](https://github.com/odoutrellot/private/wiki/Des-liens-comme-%C3%A7a)
+* Projet de guide de survit à l'usage des jeunes papas
