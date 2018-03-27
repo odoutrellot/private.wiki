@@ -1,5 +1,5 @@
 # Notes sur l'UX 
-* [Strategie UX]()
+* [Strategie UX](https://github.com/odoutrellot/private/wiki/Strategie-UX)
 
 # UX et médias
 
