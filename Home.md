@@ -1,3 +1,6 @@
+# Notes sur l'UX 
+* [Strategie UX]()
+
 # UX et médias
 
 * [Todo](https://github.com/odoutrellot/private/wiki/UX_M%C3%A9dias-Todo)
