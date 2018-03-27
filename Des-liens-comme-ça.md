@@ -12,6 +12,8 @@
 # Rien de neuf
 ## Informatique 
 * [Back market](https://www.backmarket.fr)
+## Vêtements 
+* [pariszigzag.fr/le-top-5-des-boutiques-de-fripes-a-paris](https://www.pariszigzag.fr/paris-au-quotidien/le-top-5-des-boutiques-de-fripes-a-paris)
 ## Réparer 
 * [Ifixit](https://fr.ifixit.com/)
 
