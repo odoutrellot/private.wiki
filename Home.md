@@ -1,5 +1,6 @@
 # Notes sur l'UX 
 * [Strategie UX](https://github.com/odoutrellot/private/wiki/Strategie-UX)
+* [Tri par carte](https://github.com/odoutrellot/private/wiki/Tri-par-carte)
 
 # UX et médias
 
