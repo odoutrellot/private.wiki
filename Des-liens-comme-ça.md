@@ -17,6 +17,9 @@
 ## Réparer 
 * [Ifixit](https://fr.ifixit.com/)
 
+# Libre 
+* https://framaclic.org/
+
 # Divers
 * [Abe books](https://www.abebooks.fr/) : Site de récupération de livres rares ou plus édités 
 * [La boutique du bois](https://www.laboutiquedubois.com/)
