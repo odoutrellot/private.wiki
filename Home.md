@@ -9,6 +9,7 @@
 * [Todo](https://github.com/odoutrellot/private/wiki/UX_M%C3%A9dias-Todo)
 * [Logs](https://github.com/odoutrellot/private/wiki/UX_Medias--Logs)
 * [Pistes de réflexion](https://github.com/odoutrellot/private/wiki/Pistes-de-r%C3%A9flexion)
+* Etre un média rentable
 
 # Ecriture 
 * [Liens écriture](https://github.com/odoutrellot/private/wiki/Liens-%C3%A9criture)
