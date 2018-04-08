@@ -1,1 +1,5 @@
- xs
+
+### https://blog.mollie.com/on-design-workflow-a76061c3e4f0 (au final pas tant de choses utiles)
+* Définir le problème 
+* Explorer les possibilités pour répondre au problème 
+* Conserver tous les éléments de travail sur l'exploration
