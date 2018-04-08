@@ -23,4 +23,10 @@
 * Icono
 * Aniamtion
 * Son
-#####
+##### Créer une collection d'éléments d'interface
+Grosso modo, on est toujours sur une organisation à quatre niveaux : 
+* Elements (la base)
+* Composants (assemblages d'éléments)
+* Régions (blocs complexes)
+* Layout (structures de pages)
+Après avoir compléter l'inventaire vient le temps où on fusionne et on cherche à redonner de la cohérence aux éléments. 
