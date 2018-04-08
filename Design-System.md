@@ -30,3 +30,11 @@ Grosso modo, on est toujours sur une organisation à quatre niveaux :
 * Régions (blocs complexes)
 * Layout (structures de pages)
 Après avoir compléter l'inventaire vient le temps où on fusionne et on cherche à redonner de la cohérence aux éléments. 
+#### Chap 3 Building your design system
+Avoir un reposotory indépendant de la base exploitée 
+
+Différents types de patterns : 
+* modulaire : se contient lui même sans dépendances 
+* composable : peut être combiné pour créer d'autres patterns
+* générique : utilisé dans beaucoup de cas différents 
+* flexible : le composant peut être adapté en fonction des situations
