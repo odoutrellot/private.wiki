@@ -38,3 +38,7 @@ Différents types de patterns :
 * composable : peut être combiné pour créer d'autres patterns
 * générique : utilisé dans beaucoup de cas différents 
 * flexible : le composant peut être adapté en fonction des situations
+#### Chap 4 Putting your design system into practice
+* Tester sur des projets internes
+* Montrer la valeur du projet dans un environnement en bac à sable 
+* “If it’s not documented, it doesn’t exist.”
