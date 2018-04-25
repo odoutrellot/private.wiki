@@ -10,12 +10,14 @@
 * [Stickers garé comme une merde](http://www.garecommeunemerde.fr/gcum/boutique/gcum-2/)
 
 # Rien de neuf
-## Informatique 
+## Informatique et électroménager 
 * [Back market](https://www.backmarket.fr)
+* http://www.envie.org/
 ## Vêtements 
 * [pariszigzag.fr/le-top-5-des-boutiques-de-fripes-a-paris](https://www.pariszigzag.fr/paris-au-quotidien/le-top-5-des-boutiques-de-fripes-a-paris)
 ## Réparer 
 * [Ifixit](https://fr.ifixit.com/)
+
 
 # Libre 
 * https://framaclic.org/
