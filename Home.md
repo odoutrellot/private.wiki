@@ -7,6 +7,9 @@
 * [Design Workflow](https://github.com/odoutrellot/private/wiki/Design-Workflow)
 * [Des liens](https://github.com/odoutrellot/private/wiki/Des-liens-(UX))
 
+# Notes sur le design 
+* [Grilles](https://github.com/odoutrellot/private/wiki/Grilles)
+
 # UX et médias
 
 * [Todo](https://github.com/odoutrellot/private/wiki/UX_M%C3%A9dias-Todo)
