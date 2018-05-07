@@ -5,3 +5,7 @@
 
 ## Personas
 * des visages https://uifaces.co/
+
+## Accessibilité 
+* https://app.contrast-finder.org/
+* http://www.accede-web.com/notices/graphique/3-couleurs/3-1-contraste-textes-arriere-plan-alternative-contrastee/
