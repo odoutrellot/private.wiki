@@ -3,6 +3,8 @@
 * outil prototypage et code https://webflow.com/
 * Sur les états d'un bouton https://cloudfour.com/thinks/designing-button-states/ 
 * https://app.xtensio.com/
+* https://css-tricks.com/examples/ResponsiveTables/responsive.php
+* http://uxrecipe.github.io/
 
 ## Personas
 * des visages https://uifaces.co/
