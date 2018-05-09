@@ -1,5 +1,6 @@
 # Médias 
 * [Ref de mai 2018](http://www.webdesignertrends.com/2018/05/interfaces-magazine-inspiration/)
+* Acrimed met ses notes de bas de page en sidebar http://www.acrimed.org/Manifestation-du-1er-mai-a-Paris-les-medias
 
 # Newsletter 
 ## https://www.meta-media.fr/2018/05/07/les-editeurs-affinent-les-strategies-editoriales-de-leurs-newsletters.html
