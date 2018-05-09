@@ -17,6 +17,9 @@
 * [Pistes de réflexion](https://github.com/odoutrellot/private/wiki/Pistes-de-r%C3%A9flexion)
 * Etre un média rentable
 
+# [Benchmark](https://github.com/odoutrellot/private/wiki/Benchmark)
+
+
 # Ecriture 
 * [Liens écriture](https://github.com/odoutrellot/private/wiki/Liens-%C3%A9criture)
 
