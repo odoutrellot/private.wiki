@@ -5,6 +5,7 @@
 * https://app.xtensio.com/
 * https://css-tricks.com/examples/ResponsiveTables/responsive.php
 * http://uxrecipe.github.io/
+* [Un certain nombre d'éléments sur le burger menu](https://uxplanet.org/the-ultimate-guide-to-the-hamburger-menu-and-its-alternatives-e2da8dc7f1db)
 
 ## Personas
 * des visages https://uifaces.co/
