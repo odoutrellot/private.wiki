@@ -6,6 +6,9 @@
 * [Solicycle](http://solicycle.org/)
 ## Montreuil
 * [HOCYCLO](http://www.ohcyclo.org/)
+## Réparation 
+* http://velo-reparation.fr/
+* [Ifixit](https://fr.ifixit.com/)
 ## Autres 
 * [Stickers garé comme une merde](http://www.garecommeunemerde.fr/gcum/boutique/gcum-2/)
 
