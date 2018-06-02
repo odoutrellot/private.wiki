@@ -23,6 +23,8 @@
 * http://www.envie.org/
 ## Vêtements 
 * [pariszigzag.fr/le-top-5-des-boutiques-de-fripes-a-paris](https://www.pariszigzag.fr/paris-au-quotidien/le-top-5-des-boutiques-de-fripes-a-paris)
+* https://www.label-emmaus.co/fr/
+* https://www.onceagain.fr/
 ### Made in France 
 * http://www.lafabriquehexagonale.com/2010/12/vetements/
 * http://www.tranquilleemile.net/boutiquefr/
