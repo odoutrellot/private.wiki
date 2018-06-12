@@ -13,6 +13,7 @@
 * [Stickers garé comme une merde](http://www.garecommeunemerde.fr/gcum/boutique/gcum-2/)
 
 # Rien de neuf
+
 * https://cartonplein.org/
 * http://lacollecterie.org/
 * http://lamaisonduzerodechet.org/
@@ -22,15 +23,28 @@
 ## Informatique et électroménager 
 * [Back market](https://www.backmarket.fr)
 * http://www.envie.org/
+* https://www.miele.fr/electromenager/magasin-d-usine-du-blanc-mesnil-3166.htm?gclid=CjwKEAiAyanCBRDkiO6M_rDroH0SJAAfZ4KLVYki7z1pnt4P8fjjpwk_D5DA6zBsOQVSLRyUjTjW6RoCghTw_wcB
+
 ## Vêtements 
 * [pariszigzag.fr/le-top-5-des-boutiques-de-fripes-a-paris](https://www.pariszigzag.fr/paris-au-quotidien/le-top-5-des-boutiques-de-fripes-a-paris)
 * https://www.label-emmaus.co/fr/
 * https://www.onceagain.fr/
+
 ### Made in France 
 * http://www.lafabriquehexagonale.com/2010/12/vetements/
 * http://www.tranquilleemile.net/boutiquefr/
+
 ## Réparer 
 * [Ifixit](https://fr.ifixit.com/)
+
+## Cadeaux
+* https://lp.wecandoo.fr/
+* https://bisly.co/ (pas récup)
+
+# Végétarisme
+* http://www.unmondevegan.com/index.cfm
+* https://visuels.l214.com/sites/vegoresto.fr/2017/Booqi-oct2017/web/BooQi-2017.pdf
+* https://vegan-pratique.fr/conseil/boutiques-respectueuses-des-animaux/
 
 
 # Libre 
