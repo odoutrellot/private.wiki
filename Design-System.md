@@ -2,6 +2,9 @@
 * https://medium.com/eightshapes-llc/system-features-step-by-step-e69c90982630 sur le processus de production, idées pour normaliser la prod 
 * https://medium.com/owl-studios/laying-the-foundations-7e503ef2120f > Des exemples de styleguide 
 
+### Exemples 
+* [Amazon](https://www.behance.net/gallery/69343615/Amazon-Web-Services-Design-System)
+
 ### https://www.designbetter.co/design-systems-handbook
 #### Chap 1 - Introduction
 * Importance de la notion de standard dans le systeme comme moyen de réduire les coûts de cognition et permettre un repérage, donc une utilisation, plus faciles (exemple : les conventions de nom)
