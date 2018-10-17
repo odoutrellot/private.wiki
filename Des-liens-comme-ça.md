@@ -14,6 +14,7 @@
 
 # Rien de neuf
 
+* http://lowtechlab.org/wiki/Accueil
 * https://cartonplein.org/
 * http://lacollecterie.org/
 * http://lamaisonduzerodechet.org/
