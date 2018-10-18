@@ -1,2 +1,2 @@
 ## Base
-* [User Interviews: How, When, and Why to Conduct [NNGROUP]](https://www.nngroup.com/articles/user-interviews/?utm_source=Alertbox&utm_campaign=132c7d3c30-user_interviews_store_finders_2018_10_08&utm_medium=email&utm_term=0_7f29a2b335-132c7d3c30-40188981)
+* [User Interviews: How, When, and Why to Conduct [NNGROUP]](https://www.nngroup.com/articles/user-interviews/?utm_source=Alertbox&utm_campaign=132c7d3c30-user_interviews_store_finders_2018_10_08&utm_medium=email&utm_term=0_7f29a2b335-132c7d3c30-40188981) > Très belle somme pour une prise de notes sur le sujet avec des conseils. 
