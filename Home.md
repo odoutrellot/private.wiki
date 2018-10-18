@@ -33,6 +33,8 @@
 
 * [Des liens comme ça](https://github.com/odoutrellot/private/wiki/Des-liens-comme-%C3%A7a)
 * [Projet de guide de survit à l'usage des jeunes papas](https://github.com/odoutrellot/private/wiki/Guide-de-survit-%C3%A0-l'usage-des-jeunes-papas)
+## Revenu/salaire universel/de base
+* [Mouvement français pour un revenu de base](https://www.revenudebase.info/)
 
 # Pour des boulots autres 
 * Ecosia
