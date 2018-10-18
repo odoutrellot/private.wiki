@@ -35,6 +35,7 @@
 * [Projet de guide de survit à l'usage des jeunes papas](https://github.com/odoutrellot/private/wiki/Guide-de-survit-%C3%A0-l'usage-des-jeunes-papas)
 ## Revenu/salaire universel/de base
 * [Mouvement français pour un revenu de base](https://www.revenudebase.info/)
+* [Utopie ou concept viable ? On fait le point sur le revenu universel[Welcomtothejungle]](https://www.welcometothejungle.co/articles/debat-revenu-universel-travail) : des concepts de base si je souhaite approfondir
 
 # Pour des boulots autres 
 * Ecosia
