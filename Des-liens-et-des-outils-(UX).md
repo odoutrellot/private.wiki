@@ -7,9 +7,6 @@
 * http://uxrecipe.github.io/
 * [Un certain nombre d'éléments sur le burger menu](https://uxplanet.org/the-ultimate-guide-to-the-hamburger-menu-and-its-alternatives-e2da8dc7f1db)
 
-## Entretiens utilisateurs 
-* [User Interviews: How, When, and Why to Conduct [NNGROUP]](https://www.nngroup.com/articles/user-interviews/?utm_source=Alertbox&utm_campaign=132c7d3c30-user_interviews_store_finders_2018_10_08&utm_medium=email&utm_term=0_7f29a2b335-132c7d3c30-40188981)
-
 ## Personas
 * des visages https://uifaces.co/
 
