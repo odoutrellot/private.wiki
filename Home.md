@@ -9,6 +9,8 @@
 * [Des liens](https://github.com/odoutrellot/private/wiki/Des-liens-(UX))
 ## Ateliers
 * [Product Box](https://www.lahautesociete.com/blog/atelier-product-box/)
+* [Atelier personas](https://www.lahautesociete.com/blog/atelier-personas-utilisateurs-conception/) mais personnellement j'ai de gros doute sur la pertinence de personas construits de cette façon. Au mieux, c'est utile pour de l'identification de profil et un peu de génération d'idée
+* [Atelier buy a feature](https://www.lahautesociete.com/blog/gestion-projets-atelier-buy-a-feature/) Plutôt intéressant pour mettre une équipe d'accord sur les fonctionnalités à mettre en place
 
 # Notes sur le design 
 * [Grilles](https://github.com/odoutrellot/private/wiki/Grilles)
