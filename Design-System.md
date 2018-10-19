@@ -1,6 +1,9 @@
 * https://medium.com/eightshapes-llc/component-examples-9c4b3bb3b308 de bonnes idées 
 * https://medium.com/eightshapes-llc/system-features-step-by-step-e69c90982630 sur le processus de production, idées pour normaliser la prod 
 * https://medium.com/owl-studios/laying-the-foundations-7e503ef2120f > Des exemples de styleguide 
+* http://bradfrost.com/blog/post/creating-themeable-design-systems/ > Brad Frost donne des éléments sur un concept de design système avec des thèmes 
+
+---
 
 ### Exemples 
 * [Amazon](https://www.behance.net/gallery/69343615/Amazon-Web-Services-Design-System)
