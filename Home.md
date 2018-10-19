@@ -38,6 +38,8 @@
 ## Revenu/salaire universel/de base
 * [Mouvement français pour un revenu de base](https://www.revenudebase.info/)
 * [Utopie ou concept viable ? On fait le point sur le revenu universel[Welcomtothejungle]](https://www.welcometothejungle.co/articles/debat-revenu-universel-travail) : des concepts de base si je souhaite approfondir
+## Vie privée / données
+* [Privacy by design : concevoir pour préserver la vie privée](http://www.internetactu.net/2018/10/18/privacy-by-design-concevoir-pour-preserver-la-vie-privee/)
 
 # Pour des boulots autres 
 * Ecosia
