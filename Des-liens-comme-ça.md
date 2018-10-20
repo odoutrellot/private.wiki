@@ -23,6 +23,7 @@
 
 ## Informatique et électroménager 
 * [Back market](https://www.backmarket.fr)
+* [La Bootique](https://la-bootique.com/)
 * http://www.envie.org/
 * https://www.miele.fr/electromenager/magasin-d-usine-du-blanc-mesnil-3166.htm?gclid=CjwKEAiAyanCBRDkiO6M_rDroH0SJAAfZ4KLVYki7z1pnt4P8fjjpwk_D5DA6zBsOQVSLRyUjTjW6RoCghTw_wcB
 
