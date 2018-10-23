@@ -55,6 +55,7 @@
 * Correspondance de logiciels propriétaires et libres https://fr.wikipedia.org/wiki/Correspondance_entre_logiciels_libres_et_logiciels_propri%C3%A9taires#Internet
 * Des applications libres et sécurisées https://guardianproject.info
 * http://libreobjet.org
+* [Un article sur l'intimité numérique qui pose de bonnes bases](https://framablog.org/2018/10/23/intimite-numerique-le-truc-a-fait-mouche/)
 
 # Divers
 * [Abe books](https://www.abebooks.fr/) : Site de récupération de livres rares ou plus édités 
