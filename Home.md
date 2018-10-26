@@ -6,6 +6,7 @@
 * [ROI](https://github.com/odoutrellot/private/wiki/ROI-et-UX)
 * [Service design](https://github.com/odoutrellot/private/wiki/Service-Design)
 * [Design Workflow](https://github.com/odoutrellot/private/wiki/Design-Workflow)
+* [Design Sprint](https://github.com/odoutrellot/private/wiki/Design-Sprint)
 * [Des liens](https://github.com/odoutrellot/private/wiki/Des-liens-(UX))
 ## Ateliers
 * [Product Box](https://www.lahautesociete.com/blog/atelier-product-box/)
