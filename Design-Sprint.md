@@ -41,6 +41,7 @@ Un prototype haute définition en 5 jours
 ## Définir les dates
 ## Définition du problème à traiter
 ## Recruter les utilisateurs pour le jour 5 
+
 # Jour 1 : Comprendre 
 ## A quoi ça sert ?
 * Définir la compréhension du sujet 
@@ -89,9 +90,16 @@ Un prototype haute définition en 5 jours
 2. Noter les idées 
 3. Faire un crazy eight
 4. Sketch final (pas de recherche de quelque chose de joli)
+
 # Jour 3 : Décider 
 ## Objectif
+* Choisir les idées les plus pertinentes pour en faire un prototype 
+* Parvenir à sortir d'une logique de points de vues 
+* Rappeler les goals que l'on a défini en jour 1
 ## Déroulement 
+#### The Sticky Descision
+* Tout le monde revoit les design qui ont été produits, en silence et en notant ce qu'ils aiment et ce qu'ils n'aiment pas 
+* Chacun colle des gommettes sur les éléments qu'il trouve utile 
 # Jour 4 : Prototyper 
 # Jour 5 : Tester
 
