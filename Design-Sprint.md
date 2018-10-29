@@ -40,7 +40,7 @@ Un prototype haute définition en 5 jours
 `L'idéal est une salle tranquille, pas trop petite, avec des murs vides et / ou des fenêtres qui nous permettront de coller des Post-it et autre matériel pendant toute la durée du Sprint. Il est nécessaire d'avoir accès à un Wifi. Si la salle comporte déjà des whiteboards, flipcharts etc, c'est idéal.`
 ## Définir les dates
 ## Définition du problème à traiter
-## Recruter les utilisateurs pour le jour 5 
+## Recruter les utilisateurs pour le jour 5 (plutôt à faire en jour 2)
 
 # Jour 1 : Comprendre 
 ## A quoi ça sert ?
@@ -126,6 +126,21 @@ Les besoins :
 * Si on a un peu de temps en rab on peut prévoir un dry test j'imagine 
  
 # Jour 5 : Tester
+## Objectif
+* Valider les partis pris qui ont été fait plus tôt dans la semaine 
+## Déroulement 
+### Matin
+#### Interviews 
+* en 1to1 avec les personnes qui collent avec les cibles définies en jour 1
+* Leur montrer le prototype 
+* Le reste de l'équipe doit pouvoir voir et prendre des notes pour voir ce qui a bien fonctionné et ce qui n'a pas fonctionné 
+### Après-midi
+#### Analyse et recherche de patterns
+* Tout le monde colle ses notes sur le mur et en équipe on recherche les patterns
+* On retourne sur les questions du lundi et on recherche les réponses que l'on a pu trouver 
+#### Make a plan
+* Au moins vous pouvez lister les choses qui fonctionnent et ne fonctionnent pas 
+* Si un nouveau sprint est décidé, il n'est pas nécessaire de tout reprendre de 0, le plus important est de consolider les acquis, de mettre à jour le prototype et de tester à nouveau sur 5 personnes
 
 Sources : 
 * https://www.design-sprint.com/
