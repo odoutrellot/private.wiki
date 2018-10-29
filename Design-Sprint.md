@@ -79,7 +79,16 @@ Un prototype haute définition en 5 jours
 ## Déroulement
 ### Matin
 #### Lightning Démos
-*  
+* On se montre les solutions que chaque membre de l'équipe a vu ou connait pour le souci
+* Un personne montre les différentes solutions qui existent 
+* Une autre personne va reprendre les bonnes idées et les dessiner 
+### Après-midi
+#### Sketch
+* Chacun fait ça dans son coin 
+1. Prise de notes
+2. Noter les idées 
+3. Faire un crazy eight
+4. Sketch final (pas de recherche de quelque chose de joli)
 # Jour 3 : Décider 
 # Jour 4 : Prototyper 
 # Jour 5 : Tester
