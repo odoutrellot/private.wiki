@@ -33,6 +33,7 @@ Un prototype haute définition en 5 jours
 # Jour 0 : Préparation
 ## Définir l'équipe
 * Une personne de chaque corps de métier idéalement 
+## Lister les experts qui devront intervenir en jour 1
 ## Réunir les données
 * Côté client, récupération en mise en forme si nécessaire des données utiles au sprint
 ## Définir le lieu
@@ -70,9 +71,19 @@ Un prototype haute définition en 5 jours
 * Rôle du décideur de définir la cible que nous devrons atteindre à la fin de la semaine 
 
 # Jour 2 : Esquisser
+## Objectifs
+* Définir les solutions 
+* C'est là où on vient avec les idées qui devront figurer dans le prototype 
+* Le sketch a pour but de faire passer rapidement à une solution concrète 
+* On va faciliter l'activité pour tout le monde en découpant en plusieurs activités
+## Déroulement
+### Matin
+#### Lightning Démos
+*  
 # Jour 3 : Décider 
 # Jour 4 : Prototyper 
 # Jour 5 : Tester
 
 Sources : 
 * https://www.design-sprint.com/
+* [Vidéo de GV sur le sujet](https://www.youtube.com/watch?v=7zOBMxRYJ7I&list=PLNKW8GAxivxcwqF2OU7UvjkT_lPMqz_C8)
