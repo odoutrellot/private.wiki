@@ -109,6 +109,21 @@ Un prototype haute définition en 5 jours
 * De nouvelles idées pourraient apparaître, et qui pourraient paraître séduisantes, il est important de rester sur celles qui ont été sketchées à ce jour.
 
 # Jour 4 : Prototyper 
+## Objectifs
+* Prototyping day
+* Il faut produire une façade réaliste 
+## Déroulement
+### Choisir le bon outil
+* Parfois il peut être utile de prendre quelque chose de moins aboutit que Photoshop, l'objectif est de construire une façade le plus rapidement possible 
+### Nécessité de diviser le prototype 
+* Obligatoire pour avoir une change de le finir en 7 heures 
+Les besoins : 
+* Rédacteur
+* Collecteur d'assets (images de stock)
+* "Stitcher" (pas sûr) : celui qui est responsable de prendre tous les éléments et de s'assurer que tout colle 
+### Trial run (vers 15:00)
+* Tester le prototype et voir ce qui fonctionne ou pas 
+* Si on a un peu de temps en rab on peut prévoir un dry test j'imagine 
  
 # Jour 5 : Tester
 
