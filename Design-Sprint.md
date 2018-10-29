@@ -41,6 +41,7 @@ Un prototype haute définition en 5 jours
 ## Définir les dates
 ## Définition du problème à traiter
 ## Recruter les utilisateurs pour le jour 5 (plutôt à faire en jour 2)
+## Setting the stage 
 
 # Jour 1 : Comprendre 
 ## A quoi ça sert ?
