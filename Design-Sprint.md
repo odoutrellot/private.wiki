@@ -100,7 +100,16 @@ Un prototype haute définition en 5 jours
 #### The Sticky Descision
 * Tout le monde revoit les design qui ont été produits, en silence et en notant ce qu'ils aiment et ce qu'ils n'aiment pas 
 * Chacun colle des gommettes sur les éléments qu'il trouve utile 
+* Finalement le décideur indique ce qui sera conservé ou non dans le prototype 
+* Si plusieus idées s'affrontent, on peut passer à ce qu'on appelle un rumble
+#### Rumble 
+#### Storyboard 
+* Lister les écrans et états que l'on produit pour le prototype
+* Les dessiner en reprenant les idées et les éléments sélectionnés sur un tableau blanc
+* De nouvelles idées pourraient apparaître, et qui pourraient paraître séduisantes, il est important de rester sur celles qui ont été sketchées à ce jour.
+
 # Jour 4 : Prototyper 
+ 
 # Jour 5 : Tester
 
 Sources : 
