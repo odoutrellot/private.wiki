@@ -50,6 +50,24 @@ Un prototype haute définition en 5 jours
 * Définition des profils utilisateurs (ou mise à jour des personas) 
 * Réalisation d'un parcours utilisateur (user journey)
 * Swot de l'application actuelle
+## Déroulement 
+### Matin
+#### Start at the end (un genre de SWOT)
+* Imaginer ce que devrait être la situation si le projet de la semaine se déroule parfaitement bien 
+* Définir les buts à long termes
+* Lister l'ensemble des risques, des opportunités et questions qui vont se poser pour le projet 
+#### Make a map (user journey)
+* Diagramme des étapes que suit l'utilisateur pour utiliser le produit aujourd'hui
+### Après-midi
+#### Talk to the experts
+* Ceux qui se trouvent embarqués dans l'équipe de sprint et d'autres qui pourraient intervenir pour une demi heure 
+* Qu'ils puissent ajouter des choses à votre carte, confirmer les questionnements sur l'actuel
+#### How might we 
+* Lister l'ensemble des questions sur le projets, des éléments qui vont être à traiter sur les jours qui viennent 
+* Puis on les organise sur un mur en les regroupant par catégories 
+* Puis on votre (by a feature) pour voir celles qui sont le plus utiles pour le prototype 
+#### Pick a target 
+* Rôle du décideur de définir la cible que nous devrons atteindre à la fin de la semaine 
 
 # Jour 2 : Esquisser
 # Jour 3 : Décider 
