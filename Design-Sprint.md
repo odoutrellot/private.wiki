@@ -90,6 +90,8 @@ Un prototype haute définition en 5 jours
 3. Faire un crazy eight
 4. Sketch final (pas de recherche de quelque chose de joli)
 # Jour 3 : Décider 
+## Objectif
+## Déroulement 
 # Jour 4 : Prototyper 
 # Jour 5 : Tester
 
