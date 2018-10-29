@@ -33,12 +33,16 @@ Un prototype haute définition en 5 jours
 # Jour 0 : Préparation
 ## Définir l'équipe
 * Une personne de chaque corps de métier idéalement 
+
 ## Réunir les données
 ## Définir le lieu
 `L'idéal est une salle tranquille, pas trop petite, avec des murs vides et / ou des fenêtres qui nous permettront de coller des Post-it et autre matériel pendant toute la durée du Sprint. Il est nécessaire d'avoir accès à un Wifi. Si la salle comporte déjà des whiteboards, flipcharts etc, c'est idéal.`
 ## Définir les dates
 ## Définition du problème à traiter 
 # Jour 1 : Comprendre 
+## A quoi ça sert ?
+* Définir la compréhensif 
+## Qu'est-ce qu'on fait ? 
 # Jour 2 : Esquisser
 # Jour 3 : Décider 
 # Jour 4 : Prototyper 
