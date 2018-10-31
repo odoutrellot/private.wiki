@@ -146,5 +146,7 @@ Les besoins :
 * Si un nouveau sprint est décidé, il n'est pas nécessaire de tout reprendre de 0, le plus important est de consolider les acquis, de mettre à jour le prototype et de tester à nouveau sur 5 personnes
 
 Sources : 
+* https://designsprintkit.withgoogle.com/introduction/overview
 * https://www.design-sprint.com/
 * [Vidéo de GV sur le sujet](https://www.youtube.com/watch?v=7zOBMxRYJ7I&list=PLNKW8GAxivxcwqF2OU7UvjkT_lPMqz_C8)
+* https://www.youtube.com/watch?v=PA0fbU8ABOI&list=PLA-XO_KwLkGM9inDncW2ELyDRhmfZ7Owh
