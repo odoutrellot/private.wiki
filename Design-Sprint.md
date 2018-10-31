@@ -55,6 +55,8 @@ Un prototype haute définition en 5 jours
 * Swot de l'application actuelle
 ## Déroulement 
 ### Matin
+#### Ice breacker 
+* A imaginer 
 #### Start at the end (un genre de SWOT)
 * Imaginer ce que devrait être la situation si le projet de la semaine se déroule parfaitement bien 
 * Définir les buts à long termes
