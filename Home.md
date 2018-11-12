@@ -45,6 +45,7 @@
 * [Cartographie du revenu universel](https://fonda.asso.fr/ressources/cartographie-du-revenu-universel)
 ## Vie privée / données
 * [Privacy by design : concevoir pour préserver la vie privée](http://www.internetactu.net/2018/10/18/privacy-by-design-concevoir-pour-preserver-la-vie-privee/)
+* https://framablog.org/2018/10/23/intimite-numerique-le-truc-a-fait-mouche/
 
 # Pour des boulots autres 
 * Ecosia
