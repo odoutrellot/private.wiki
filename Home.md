@@ -46,6 +46,7 @@
 ## Vie privée / données
 * [Privacy by design : concevoir pour préserver la vie privée](http://www.internetactu.net/2018/10/18/privacy-by-design-concevoir-pour-preserver-la-vie-privee/)
 * https://framablog.org/2018/10/23/intimite-numerique-le-truc-a-fait-mouche/
+* http://www.internetactu.net/a-lire-ailleurs/dweb-vers-un-web-a-nouveau-decentralise/
 
 # Pour des boulots autres 
 * Ecosia
