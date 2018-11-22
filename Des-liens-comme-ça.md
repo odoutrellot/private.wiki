@@ -4,11 +4,14 @@
 * [velorution.org/](http://velorution.org/)
 * [Mieux se déplacer à bicyclette](http://mdb-idf.org/)
 * [Solicycle](http://solicycle.org/)
+
 ## Montreuil
 * [HOCYCLO](http://www.ohcyclo.org/)
+
 ## Réparation 
 * http://velo-reparation.fr/
 * [Ifixit](https://fr.ifixit.com/)
+
 ## Autres 
 * [Stickers garé comme une merde](http://www.garecommeunemerde.fr/gcum/boutique/gcum-2/)
 
@@ -20,6 +23,9 @@
 * http://lamaisonduzerodechet.org/
 * http://ecokado.fr
 * https://commown.fr/
+* [Un site de design homemade](http://mawilo.fr/)
+* [Oxfam France dont librairie](https://www.oxfamfrance.org/magasins-oxfam/#adresses_magasins)
+* [Mes courses en vrac](https://mescoursesenvrac.com)
 
 ## Informatique et électroménager 
 * [Back market](https://www.backmarket.fr)
