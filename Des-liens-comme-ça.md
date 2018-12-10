@@ -17,6 +17,7 @@
 
 # Rien de neuf
 
+* https://www.produitsdurables.fr/
 * http://lowtechlab.org/wiki/Accueil
 * https://cartonplein.org/
 * http://lacollecterie.org/
