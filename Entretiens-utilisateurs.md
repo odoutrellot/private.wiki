@@ -12,7 +12,12 @@ https://www.uptilab.com/fr/pourquoi-et-comment-mettre-en-place-des-entretiens-ut
 * Ne pas influencer donc idéalement ne pas dire sur quel site on va travailler 
 ### Guide d'entretien 
 * Se fixer des objectifs sur l'entretien 
+### Entretien 
+* Poser des questions qui permettent de limiter l'impression de s'exprimer sur un site en particulier
 
 # Checklist
 - [ ] Ai-je défini ma cible ?
+- [ ] Mon mode de recrutement me permet-il d'éviter les biais ?
+- [ ] Quel est l'objectif de mon étude ?
+- [ ] Ai-je le matériel adéquat (captation vidéo, ordinateur pour montrer des choses, prise de note)
 
