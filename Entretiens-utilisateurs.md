@@ -14,5 +14,5 @@ https://www.uptilab.com/fr/pourquoi-et-comment-mettre-en-place-des-entretiens-ut
 * Se fixer des objectifs sur l'entretien 
 
 # Checklist
--[] Ai-je défini ma cible ?
+- [ ] Ai-je défini ma cible ?
 
