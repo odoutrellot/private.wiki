@@ -14,6 +14,12 @@ https://www.uptilab.com/fr/pourquoi-et-comment-mettre-en-place-des-entretiens-ut
 * Se fixer des objectifs sur l'entretien 
 ### Entretien 
 * Poser des questions qui permettent de limiter l'impression de s'exprimer sur un site en particulier
+`Pour mener nos entretiens utilisateurs nous décomposons le test en 5 séquences. Chacune des séquences comportent plusieurs questions et vont nous permettre d’apprendre à connaitre notre testeur et de cerner davantage ses attentes :
+– Habitudes digitales
+– Navigation libre en tant que client ou prospect
+– Test de compréhension de l’offre proposée
+– Plusieurs navigations scénarisées sur site web puis application
+– Axes d’amélioration`
 
 # Checklist
 - [ ] Ai-je défini ma cible ?
