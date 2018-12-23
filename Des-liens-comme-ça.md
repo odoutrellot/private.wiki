@@ -71,3 +71,7 @@
 * [Jardin des bordes](http://jardins-des-bordes.org/)
 * [Eco Design Fablab](http://ecodesignfablab.org/)
 
+# Vie privée 
+
+* Générateur de SMS pour validation de comptes sur internet https://www.receive-sms-online.info/
+* Numéro de téléphone virtuel https://www.ippi.com/
