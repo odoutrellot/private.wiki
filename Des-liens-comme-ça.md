@@ -17,6 +17,7 @@
 
 # Rien de neuf
 
+* http://riendeneuf.org/les-alternatives/
 * https://jechine.fr/
 * https://www.produitsdurables.fr/
 * http://lowtechlab.org/wiki/Accueil
