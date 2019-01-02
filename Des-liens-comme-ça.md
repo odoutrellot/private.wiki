@@ -57,6 +57,7 @@
 * http://www.unmondevegan.com/index.cfm
 * https://visuels.l214.com/sites/vegoresto.fr/2017/Booqi-oct2017/web/BooQi-2017.pdf
 * https://vegan-pratique.fr/conseil/boutiques-respectueuses-des-animaux/
+* http://howimetyourtofu.com/
 
 
 # Libre 
