@@ -62,6 +62,7 @@
 
 
 # Libre 
+* [Dogmazic, musique libre](http://dogmazic.net/)
 * https://framaclic.org/
 * Correspondance de logiciels propriétaires et libres https://fr.wikipedia.org/wiki/Correspondance_entre_logiciels_libres_et_logiciels_propri%C3%A9taires#Internet
 * Des applications libres et sécurisées https://guardianproject.info
