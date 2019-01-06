@@ -19,6 +19,7 @@
 
 * http://riendeneuf.org/les-alternatives/
 * https://jechine.fr/
+* https://www.luckyfind.fr/
 * https://www.produitsdurables.fr/
 * http://lowtechlab.org/wiki/Accueil
 * https://cartonplein.org/
