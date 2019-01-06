@@ -22,8 +22,8 @@
 * https://www.luckyfind.fr/
 * https://www.produitsdurables.fr/
 * http://lowtechlab.org/wiki/Accueil
-* https://cartonplein.org/
-* http://lacollecterie.org/
+* [Cartons pleins : cartons d'occasions](https://cartonplein.org/)
+* [La collecterie à Montreuil](http://lacollecterie.org/)
 * http://lamaisonduzerodechet.org/
 * http://ecokado.fr
 * https://commown.fr/
