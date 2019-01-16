@@ -42,6 +42,9 @@
 * https://www.label-emmaus.co/fr/
 * https://www.onceagain.fr/
 
+## Meubles 
+* [Des meubles faits à partir de déchets industriels : maximum.paris](https://www.maximum.paris/pages/maximum)
+
 ### Made in France 
 * http://www.lafabriquehexagonale.com/2010/12/vetements/
 * http://www.tranquilleemile.net/boutiquefr/
