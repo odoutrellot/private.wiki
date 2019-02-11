@@ -30,6 +30,7 @@
 * [Un site de design homemade](http://mawilo.fr/)
 * [Oxfam France dont librairie](https://www.oxfamfrance.org/magasins-oxfam/#adresses_magasins)
 * [Mes courses en vrac](https://mescoursesenvrac.com)
+* [Bivouak, produits de soin bio faits en France](https://www.bivouak-paris.com/)
 
 ## Informatique et électroménager 
 * [Back market](https://www.backmarket.fr)
