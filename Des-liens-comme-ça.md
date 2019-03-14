@@ -31,7 +31,7 @@
 * [Oxfam France dont librairie](https://www.oxfamfrance.org/magasins-oxfam/#adresses_magasins)
 * [Mes courses en vrac](https://mescoursesenvrac.com)
 * [Bivouak, produits de soin bio faits en France](https://www.bivouak-paris.com/)
-* [Chaine youtube Ma ferme autonome(https://www.youtube.com/channel/UC2avy3Pwc3yVtt-tPKJn33A)
+* [Chaine youtube Ma ferme autonome](https://www.youtube.com/channel/UC2avy3Pwc3yVtt-tPKJn33A)
 
 ## Informatique et électroménager 
 * [Back market](https://www.backmarket.fr)
