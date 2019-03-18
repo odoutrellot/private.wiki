@@ -9,9 +9,9 @@
 * [Design Sprint](https://github.com/odoutrellot/private/wiki/Design-Sprint)
 * [Recherche utilisateurs](https://github.com/odoutrellot/private/wiki/Recherche-utilisateurs)
 * [Des liens](https://github.com/odoutrellot/private/wiki/Des-liens-(UX))
-
+ 
 * [404](https://github.com/odoutrellot/private/wiki/404)
-
+ 
 ## Ateliers
 * [Product Box](https://www.lahautesociete.com/blog/atelier-product-box/)
 * [Atelier personas](https://www.lahautesociete.com/blog/atelier-personas-utilisateurs-conception/) mais personnellement j'ai de gros doute sur la pertinence de personas construits de cette façon. Au mieux, c'est utile pour de l'identification de profil et un peu de génération d'idée
