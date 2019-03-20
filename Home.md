@@ -8,7 +8,7 @@
 * [Design Workflow](https://github.com/odoutrellot/private/wiki/Design-Workflow)
 * [Design Sprint](https://github.com/odoutrellot/private/wiki/Design-Sprint)
 * [Recherche utilisateurs](https://github.com/odoutrellot/private/wiki/Recherche-utilisateurs)
-* [Des liens et des outils]((Des liens et des outils (UX)))
+* [Des liens et des outils](https://github.com/odoutrellot/private/wiki/Des-liens-et-des-outils-(UX))
 * [404](https://github.com/odoutrellot/private/wiki/404)
 ## Ateliers
 * [Product Box](https://www.lahautesociete.com/blog/atelier-product-box/)
