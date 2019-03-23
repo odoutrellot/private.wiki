@@ -50,9 +50,9 @@
 * http://www.internetactu.net/a-lire-ailleurs/dweb-vers-un-web-a-nouveau-decentralise/
 ## Sécurité numérique 
 * https://iaata.info/Ne-jamais-eteindre-son-telephone-une-nouvelle-approche-a-la-culture-de-la-2943.html?fbclid=IwAR1b2MFk6myAb1VsJIGlVd2Vbwnf1I8eLN5WjLt0WPxA14-_VTw7zLPtLdo
+* https://guide.boum.org/
 * https://guide.boum.org/tomes/1_hors_connexions/pdf/guide-tome1-a4-20170910.pdf
 * https://guide.boum.org/tomes/2_en_ligne/pdf/guide-tome2-a4-20170713.pdf
 * http://www.article11.info/?Petits-conseils-de-guerilla
 # Pour des boulots autres 
-* Ecosia
 * https://recrutement.leboncoin.fr/
