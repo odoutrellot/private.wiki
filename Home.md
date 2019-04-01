@@ -10,6 +10,8 @@
 * [Recherche utilisateurs](https://github.com/odoutrellot/private/wiki/Recherche-utilisateurs)
 * [Des liens et des outils](https://github.com/odoutrellot/private/wiki/Des-liens-et-des-outils-(UX))
 * [404](https://github.com/odoutrellot/private/wiki/404)
+## Recherche utilisateur
+* [Général](https://github.com/odoutrellot/private/wiki/Recherche-utilisateurs-g%C3%A9n%C3%A9ralit%C3%A9s)
 ## Ateliers
 * [Product Box](https://www.lahautesociete.com/blog/atelier-product-box/)
 * [Atelier personas](https://www.lahautesociete.com/blog/atelier-personas-utilisateurs-conception/) mais personnellement j'ai de gros doute sur la pertinence de personas construits de cette façon. Au mieux, c'est utile pour de l'identification de profil et un peu de génération d'idée
