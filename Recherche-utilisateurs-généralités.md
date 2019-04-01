@@ -1,1 +1,1 @@
-https://uxdesign.cc/user-research-methods-how-to-choose-the-right-one-6087c27343ce?sk=3aaa1330224513c6852b5c045d85b897
+ 
