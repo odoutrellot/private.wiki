@@ -10,6 +10,7 @@
 * [Recherche utilisateurs](https://github.com/odoutrellot/private/wiki/Recherche-utilisateurs)
 * [Des liens et des outils](https://github.com/odoutrellot/private/wiki/Des-liens-et-des-outils-(UX))
 * [404](https://github.com/odoutrellot/private/wiki/404)
+* https://www.nngroup.com/articles/3-click-rule/
 ## Recherche utilisateur
 * [Général](https://github.com/odoutrellot/private/wiki/Recherche-utilisateurs-g%C3%A9n%C3%A9ralit%C3%A9s)
 ## Ateliers
